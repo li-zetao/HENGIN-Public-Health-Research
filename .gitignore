@@ -1,0 +1,17 @@
+*
+!/data/
+!/docs/
+!/tests/
+!/.gitignore
+!/CHANGELOG.md
+!/PROJECT_STATUS.md
+!/README.md
+!/build_panel.py
+!/data/README.md
+!/docs/data_dictionary.md
+!/docs/data_sources.md
+!/docs/methodology.md
+!/docs/validation_protocol.md
+!/hengin.py
+!/requirements.txt
+!/tests/test_hengin.py
