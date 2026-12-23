@@ -6,4 +6,4 @@ The research baseline is the versioned NeiwaiZhixi reproduction project, cross-c
 
 Verified locally on Python 3.12.16 with the pinned packages. Both core panels, weighted sodium estimates, extended interaction tables and full baseline and XGBoost prediction tables matched their historical counterparts. The independent annual implementation reproduced the principal MAEs.
 
-Pending publication review. Remaining work includes review of redistribution rights, independent code review, a fully automated raw-source importer and validation against a later data vintage. No hosted research service is available.
+Published on [GitHub](https://github.com/li-zetao/HENGIN-Public-Health-Research) at commit 9c91234. The public repository contains code, documentation and synthetic tests. Data redistribution rights and a code license remain under review. Further work includes independent code review, a fully automated raw-source importer and validation against a later data vintage. No hosted research service is available.

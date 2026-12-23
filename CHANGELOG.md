@@ -2,6 +2,7 @@
 
 ## 0.1.0-rc1 · 2026-12-23
 
+- Published the first public research snapshot on the main branch at commit 9c91234.
 - Replayed historical processing and validation in isolation.
 - Added a compact annual panel builder, grouped benchmarks, held-out TreeSHAP summaries and synthetic regression tests.
 - Separated the public candidate from private data, reports and prior Git history.
